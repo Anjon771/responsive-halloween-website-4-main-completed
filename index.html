@@ -1,41 +1,60 @@
 <!DOCTYPE html>
-   <html lang="en">
-   <head>
-      <meta charset="UTF-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pumpkin House | Paint it yourself</title>
+<meta name="description" content="A Halloween craft page where a clay pumpkin house is painted as you scroll, with kits to order.">
+<link rel="icon" href="img/done.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">Pumpkin House</a>
+  <nav aria-label="Main"><a href="#make">Paint it</a><a href="#menu">Kits</a><a href="#about">The studio</a><a href="#find">Workshop</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<div class="sun" aria-hidden="true"></div>
+  <h1><span><i>Tiny house,</i></span> <span><i>big evening</i></span></h1>
+  <div class="prod two2"><img src="img/bare.webp" alt="" width="944" height="1100"><img src="img/done.webp" alt="A small wooden house between orange pumpkins" width="944" height="1100"></div>
+  <div class="say"><p>A clay house, nine paints, and one brush. Move over it to paint.</p><a class="btn" href="#menu">Choose a kit</a></div>
+</div></section>
 
-      <!--=============== FAVICON ===============-->
-      <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><img class="bare" src="img/bare.webp" alt="" width="944" height="1100"><img class="done" src="img/done.webp" alt="" width="944" height="1100"><svg class="brush" viewBox="0 0 120 300"><path d="M44 150h32l-4 128q-12 22-24 0Z" fill="#5b2a86"/><rect x="38" y="112" width="44" height="46" rx="6" fill="#d9d2e6"/><path d="M38 114q-10-60 22-106 32 46 22 106Z" fill="#ff7a1a"/></svg></div>
+  <div><h2>Paint it</h2><ol id="steps">
+    <li><h3>Start with plain clay</h3><p>Dry, light and a bit ugly. That is normal.</p></li>
+    <li><h3>Orange from the bottom</h3><p>Two thin coats. Thick paint hides the smiles.</p></li>
+    <li><h3>Then the dark wood</h3><p>Keep the windows clean, they get yellow later.</p></li>
+    <li><h3>Bats at the end</h3><p>Put a candle behind it and turn off the light.</p></li>
+  </ol></div>
+</div></div></section>
 
-      <!--=============== REMIXICONS ===============-->
-      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.css">
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Kits</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
 
-      <!--=============== ATROPOS CSS ===============-->
-      <link rel="stylesheet" href="">
-
-      <!--=============== CSS ===============-->
-      <link rel="stylesheet" href="assets/css/styles.css">
-
-      <title>Responsive halloween website - Bedimcode</title>
-   </head>
-   <body>
-      <!--==================== HEADER ====================-->
-      <header class="header" id="header">
-         
-      </header>
-
-      <!--==================== MAIN ====================-->
-      <main class="main">
-         <!--==================== HOME ====================-->
-         <section class="home">
-            
-         </section>
-      </main>
-      
-      <!--=============== ATROPOS JS ===============-->
-      <script src=""></script>
-
-      <!--=============== MAIN JS ===============-->
-      <script src="assets/js/main.js"></script>
-   </body>
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">Made on a kitchen table</h2><p class="rise">Every house is pressed by hand and dried for four days. The three skeletons in the window are optional, but they do ask.</p><p class="rise">If a piece breaks in the post, send a photo and we send a new one.</p></div>
+  <div class="pic2 rise"><img src="img/bare.webp" alt="The same house in plain unpainted clay" width="944" height="1100" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/done.webp" alt="The painted pumpkin house" width="944" height="1100" loading="lazy"></div>
+  <div><h2 class="rise">Saturday workshop</h2><p class="rise">Two hours, tea and cake, and somebody to hold the hair dryer. Children paint better than you, so do not compare.</p><p class="rise"><a class="btn" href="#menu">Choose a kit</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(21vw,335px)"><span style="--i:0">P</span><span style="--i:1">u</span><span style="--i:2">m</span><span style="--i:3">p</span><span style="--i:4">k</span><span style="--i:5">i</span><span style="--i:6">n</span></p><div class="wrap foot"><p>Wash the brush first.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your basket</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
+</body>
 </html>
